@@ -1,9 +1,9 @@
-## Home
+# Home
 * [README](https://github.com/Sk1erLLC/Elementa/blob/master/README.md)
 * [LICENSE](https://github.com/Sk1erLLC/Elementa/blob/master/README.md)
 * Contribute
 ***
-## Components
+# Components
 * UIContainer
 * UIBlock
 * UIRoundedRectangle
@@ -11,7 +11,7 @@
 * UIText
 * UIImage
 ***
-## Constraints
+# Constraints
 ### Position Constraints
 * PixelConstraint
 * CenterConstraint
@@ -26,6 +26,6 @@
 * ConstantColorConstraint
 * RainbowConstraint
 ***
-## Effects
+# Effects
 * ScissorEffect
 * StencilEffect
