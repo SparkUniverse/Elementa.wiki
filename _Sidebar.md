@@ -25,3 +25,7 @@
 ### Color Constraints
 * ConstantColorConstraint
 * RainbowConstraint
+***
+## Effects
+* ScissorEffect
+* StencilEffect
